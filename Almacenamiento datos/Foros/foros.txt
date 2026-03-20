@@ -1,0 +1,7 @@
+1. ¿Cuáles son los desafios específicos que se podrían enfrentar en términos de infraestructura, conectividad, regulaciones y costos?
+Ecuador actualmente no posee la infraestructura para modernizar los sistemas monolíticos en los que muchas de sus aplicaciones, tanto públicas como privadas. Hace falta la inversión con el fin de optimizar el rendimiento de aplicaciones públicas y estatales.
+
+2. ¿Qué oportunidades existen en el mercado ecuatoriano para aprovechar estas tecnologías?
+
+Las oportunidades son muy amplias debido a que los sistemas en y datos en Ecuador han crecido exponencialmente debido a la digitalización de la información desde la pandemia. Muchos negocios optaron por migrar
+

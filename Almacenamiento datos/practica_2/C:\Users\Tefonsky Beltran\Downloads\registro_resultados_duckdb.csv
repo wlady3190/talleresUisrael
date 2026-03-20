@@ -1,0 +1,3 @@
+Consulta,Tecnología,Mejor tiempo (ms),Promedio (ms),Observación técnica
+Conteo por tipo (30 días),DuckDB + Parquet,5.17,7.569,Lectura columnar (Parquet) + pushdown de filtros; buen desempeño en agregaciones.
+Top 10 usuarios (click 14 días),DuckDB + Parquet,6.596,9.33,Filtro por tipo + ventana temporal; agregación eficiente en motor analítico.
